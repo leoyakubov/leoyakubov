@@ -8,12 +8,12 @@ I build production-shaped backend systems that are easy to reason about, safe to
 
 ## Currently
 
-- Building WeblinkPilot as a flagship backend portfolio project.
+- Practicing backend engineering through production-shaped portfolio projects.
 - Refreshing modern backend, cloud, distributed systems, and AI-assisted development workflows.
 
 ## Featured Projects
 
-- [WeblinkPilot](https://github.com/leoyakubov/weblink-pilot) - flagship URL shortener with modular backend architecture, Redis-backed redirects, analytics, authentication, and admin monitoring.
+- [WeblinkPilot](https://github.com/leoyakubov/weblink-pilot) - production-shaped URL shortener with modular backend architecture, Redis-backed redirects, analytics, authentication, and admin monitoring.
 - [2-Factor Authentication Demo](https://github.com/leoyakubov/2-factor-authentication-demo) - full-stack auth project with MFA, recovery codes, CSRF protection, and JWT sessions.
 
 ## Tech Stack
@@ -35,4 +35,4 @@ I build production-shaped backend systems that are easy to reason about, safe to
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/leonid-yakubov/)
-- [CV](https://docs.google.com/document/d/1I6aXygtT8o2w48wzY8k5rRfC2z2Hk-xNjcxwHof3gpA/edit?usp=drive_link)
+- [CV](https://docs.google.com/document/d/1I6aXygtT8o2w48wzY8k5rRfC2z2Hk-xNjcxwHof3gpA/edit?usp=sharing)
