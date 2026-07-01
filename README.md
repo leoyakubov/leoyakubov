@@ -2,35 +2,38 @@
 
 ## Senior Java Backend Engineer
 
-I bring 10+ years of experience building and modernizing backend systems for
-enterprise applications and SaaS products.
+Building production-ready Java backend systems with a focus on maintainability,
+modernization, security, and long-term operational ownership.
 
-I build production-shaped backend systems that are easy to reason about, safe to
-evolve, and grounded in real-world trade-offs.
+I bring 10+ years of experience developing and modernizing enterprise
+applications and SaaS products.
+
+I enjoy designing backend systems that are easy to understand, evolve, and
+operate in production.
 
 ## Currently
 
-- Practicing backend engineering through production-shaped portfolio projects.
-- Refreshing modern backend, cloud, distributed systems, and AI-assisted
-  development workflows.
+Building production-shaped backend portfolio projects while refreshing modern
+Java, cloud, distributed systems, and AI-assisted development practices in
+preparation for my next backend engineering role.
 
 ## Featured Projects
 
-- [WeblinkPilot](https://github.com/leoyakubov/weblink-pilot) - production-shaped
-  URL shortener with modular backend architecture, Redis-backed redirects,
-  analytics, authentication, admin monitoring, and AI link enrichment.
-- [2-Factor Authentication Demo](https://github.com/leoyakubov/2-factor-authentication-demo)
-  - full-stack auth project with MFA, recovery codes, CSRF protection, and JWT
-  sessions.
+- [WeblinkPilot][weblink-pilot] - production-shaped URL shortener showcasing
+  modular monolith architecture, Redis caching, analytics, AI enrichment, and
+  Dockerized infrastructure.
+- [2-Factor Authentication Demo][two-factor-auth] - authentication reference
+  project featuring MFA, JWT cookie sessions, CSRF protection, recovery codes,
+  and secure account workflows.
 
 ## Tech Stack
 
-- **Backend**: Java, Spring Framework, Spring Boot, Spring Security,
-  Hibernate/JPA, REST APIs
-- **Data**: PostgreSQL, MySQL, MongoDB, Redis, Solr
+- **Backend**: Java, Spring Framework, Spring Boot, Spring Security, OAuth2,
+  Hibernate/JPA, REST APIs, OpenAPI
+- **Data**: PostgreSQL, MySQL, MongoDB, Redis, Solr, Flyway
 - **Messaging**: ActiveMQ
 - **Infra**: Docker, AWS (EC2, S3, Cognito), Linux
-- **CI/CD & Quality**: Git, GitHub Actions, Jenkins, GitLab CI, JUnit, Mockito
+- **CI/CD & Quality**: GitHub Actions, Jenkins, GitLab CI, Testcontainers
 
 ## Focus
 
@@ -44,3 +47,6 @@ evolve, and grounded in real-world trade-offs.
 
 - [LinkedIn](https://www.linkedin.com/in/leonid-yakubov/)
 - [CV](https://docs.google.com/document/d/1I6aXygtT8o2w48wzY8k5rRfC2z2Hk-xNjcxwHof3gpA/edit?usp=sharing)
+
+[weblink-pilot]: https://github.com/leoyakubov/weblink-pilot
+[two-factor-auth]: https://github.com/leoyakubov/2-factor-authentication-demo
