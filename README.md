@@ -13,7 +13,7 @@ I build production-shaped backend systems that are easy to reason about, safe to
 
 ## Featured Projects
 
-- [WeblinkPilot](https://github.com/leoyakubov/weblink-pilot) - production-shaped URL shortener with modular backend architecture, Redis-backed redirects, analytics, authentication, and admin monitoring.
+- [WeblinkPilot](https://github.com/leoyakubov/weblink-pilot) - production-shaped URL shortener with modular backend architecture, Redis-backed redirects, analytics, authentication, admin monitoring, and AI link enrichment for classification, summaries, tags, and suggested aliases.
 - [2-Factor Authentication Demo](https://github.com/leoyakubov/2-factor-authentication-demo) - full-stack auth project with MFA, recovery codes, CSRF protection, and JWT sessions.
 
 ## Tech Stack
