@@ -3,19 +3,19 @@
 ## Senior Java Backend Engineer
 
 Building production-ready Java backend systems with a focus on maintainability,
-modernization, security, and long-term operational ownership.
+modernization, security, and production ownership.
 
 I bring 10+ years of experience developing and modernizing enterprise
 applications and SaaS products.
 
-I enjoy designing backend systems that are easy to understand, evolve, and
-operate in production.
+I build backend systems that are easy to understand, evolve, and operate in
+production.
 
 ## Currently
 
-Building production-shaped backend portfolio projects while refreshing modern
-Java, cloud, distributed systems, and AI-assisted development practices in
-preparation for my next backend engineering role.
+Building production-shaped backend portfolio projects while deepening experience
+with modern Java, cloud technologies, distributed systems, and AI-assisted
+development in preparation for my next backend engineering role.
 
 ## Featured Projects
 
@@ -30,9 +30,9 @@ preparation for my next backend engineering role.
 
 - **Backend**: Java, Spring Framework, Spring Boot, Spring Security, OAuth2,
   Hibernate/JPA, REST APIs, OpenAPI
-- **Data**: PostgreSQL, MySQL, MongoDB, Redis, Solr, Flyway
+- **Persistence**: PostgreSQL, MySQL, MongoDB, Redis, Solr
 - **Messaging**: ActiveMQ
-- **Infra**: Docker, AWS (EC2, S3, Cognito), Linux
+- **Infrastructure**: Docker, Flyway, AWS (EC2, S3, Cognito), Linux
 - **CI/CD & Quality**: GitHub Actions, Jenkins, GitLab CI, Testcontainers
 
 ## Focus
