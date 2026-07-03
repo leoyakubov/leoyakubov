@@ -34,6 +34,7 @@ development in preparation for my next backend engineering role.
 - **Messaging**: ActiveMQ
 - **Infrastructure**: Docker, Flyway, AWS (EC2, S3, Cognito), Linux
 - **CI/CD & Quality**: GitHub Actions, Jenkins, GitLab CI, Testcontainers
+- **Engineering**: Testing, Refactoring, Production troubleshooting, Automation, Backend modernization
 
 ## Focus
 
