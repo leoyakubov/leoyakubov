@@ -1,6 +1,6 @@
 # Hi, I'm Leonid 👋
 
-## Senior Java Backend Engineer
+## Java Backend Engineer
 
 Building production-ready Java backend systems with a focus on maintainability,
 modernization, security, and production ownership.
