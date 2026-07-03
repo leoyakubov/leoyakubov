@@ -1,53 +1,101 @@
 # Hi, I'm Leonid 👋
 
-## Java Backend Engineer
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Leonid_Yakubov-0A66C2?logo=linkedin)](https://www.linkedin.com/in/leonid-yakubov/)
+[![Resume](https://img.shields.io/badge/Resume-PDF-red)](https://docs.google.com/document/d/1I6aXygtT8o2w48wzY8k5rRfC2z2Hk-xNjcxwHof3gpA/edit?usp=sharing)
+[![Email](https://img.shields.io/badge/Email-leo.yakubov%40gmail.com-EA4335?logo=gmail)](mailto:leo.yakubov@gmail.com)
 
-Building production-ready Java backend systems with a focus on maintainability,
-modernization, security, and production ownership.
+Senior Java Backend Engineer with 10+ years of experience building and modernizing
+enterprise applications and SaaS products.
 
-I bring 10+ years of experience developing and modernizing enterprise
-applications and SaaS products.
+I enjoy building backend systems that are easy to understand, evolve, automate,
+and operate reliably in production.
 
-I build backend systems that are easy to understand, evolve, and operate in
-production.
+My background includes enterprise platforms, backend modernization, production
+troubleshooting, CI/CD, deployment automation, and operational ownership.
 
-## Currently
+---
 
-Building production-shaped backend portfolio projects while deepening experience
-with modern Java, cloud technologies, distributed systems, and AI-assisted
-development in preparation for my next backend engineering role.
+## 🛠 Tech Stack
 
-## Featured Projects
+### Backend
 
-- [WeblinkPilot][weblink-pilot] - production-shaped URL shortener showcasing
-  modular monolith architecture, Redis caching, analytics, AI enrichment, and
-  Dockerized infrastructure.
-- [2-Factor Authentication Demo][two-factor-auth] - authentication reference
-  project featuring MFA, JWT cookie sessions, CSRF protection, recovery codes,
-  and secure account workflows.
+Java • Spring Framework • Spring Boot • Spring Security • Hibernate / JPA •
+REST APIs • OpenAPI
 
-## Tech Stack
+### Data
 
-- **Backend**: Java, Spring Framework, Spring Boot, Spring Security, OAuth2,
-  Hibernate/JPA, REST APIs, OpenAPI
-- **Persistence**: MySQL, PostgreSQL, MongoDB, Redis, Solr
-- **Messaging**: ActiveMQ
-- **Infrastructure**: Docker, AWS (EC2, S3, Cognito), Linux, Flyway, Liquibase
-- **CI/CD & Quality**: Jenkins, GitLab CI, GitHub Actions, Testcontainers
-- **Engineering**: Testing, Refactoring, Production troubleshooting, Automation, Backend modernization
+MySQL • PostgreSQL • MongoDB • Redis • Solr
 
-## Focus
+### Messaging
 
-- production-ready backend design
-- modular monoliths and maintainability
-- authentication and security flows
-- observability and operational thinking
-- cloud and infrastructure basics
+ActiveMQ
 
-## Contact
+### Infrastructure
 
-- [LinkedIn](https://www.linkedin.com/in/leonid-yakubov/)
-- [CV](https://docs.google.com/document/d/1I6aXygtT8o2w48wzY8k5rRfC2z2Hk-xNjcxwHof3gpA/edit?usp=sharing)
+Docker • AWS (EC2, S3, Cognito) • Linux • Flyway • Liquibase
+
+### Testing & CI/CD
+
+JUnit • Mockito • Testcontainers • GitHub Actions • Jenkins • GitLab CI
+
+---
+
+## 🚀 Current Focus
+
+I'm building production-style backend portfolio projects while expanding my
+experience with modern backend architecture, cloud technologies, distributed
+systems fundamentals, and AI-assisted software development.
+
+---
+
+## ⭐ Featured Projects
+
+### [WeblinkPilot][weblink-pilot]
+
+Production-style URL shortener demonstrating modern backend engineering
+practices.
+
+**Highlights**
+
+- Modular monolith architecture
+- Redis caching
+- Analytics and reporting
+- AI-powered URL enrichment
+- Dockerized infrastructure
+- Production-oriented project structure
+
+---
+
+### [2-Factor Authentication Demo][two-factor-auth]
+
+Reference implementation of secure authentication workflows.
+
+**Highlights**
+
+- Multi-factor authentication (TOTP)
+- JWT cookie sessions
+- CSRF protection
+- Recovery codes
+- Spring Security best practices
+- Production-ready authentication flows
+
+---
+
+## 💡 Engineering Interests
+
+- Production-ready backend systems
+- Backend modernization
+- Modular monolith architecture
+- Test automation and CI/CD
+- Production troubleshooting
+- Distributed systems fundamentals
+- Cloud technologies
+- AI-assisted software development
+
+---
+
+⭐ I enjoy building software that remains maintainable, observable, and reliable
+long after its first release.
 
 [weblink-pilot]: https://github.com/leoyakubov/weblink-pilot
 [two-factor-auth]: https://github.com/leoyakubov/2-factor-authentication-demo
