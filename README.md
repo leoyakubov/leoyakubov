@@ -30,10 +30,10 @@ development in preparation for my next backend engineering role.
 
 - **Backend**: Java, Spring Framework, Spring Boot, Spring Security, OAuth2,
   Hibernate/JPA, REST APIs, OpenAPI
-- **Persistence**: PostgreSQL, MySQL, MongoDB, Redis, Solr
+- **Persistence**: MySQL, PostgreSQL, MongoDB, Redis, Solr
 - **Messaging**: ActiveMQ
-- **Infrastructure**: Docker, Flyway, AWS (EC2, S3, Cognito), Linux
-- **CI/CD & Quality**: GitHub Actions, Jenkins, GitLab CI, Testcontainers
+- **Infrastructure**: Docker, AWS (EC2, S3, Cognito), Linux, Flyway, Liquibase
+- **CI/CD & Quality**: Jenkins, GitLab CI, GitHub Actions, Testcontainers
 - **Engineering**: Testing, Refactoring, Production troubleshooting, Automation, Backend modernization
 
 ## Focus
