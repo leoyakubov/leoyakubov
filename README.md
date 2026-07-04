@@ -4,7 +4,7 @@
 [![Resume](https://img.shields.io/badge/Resume-PDF-red)](https://docs.google.com/document/d/1I6aXygtT8o2w48wzY8k5rRfC2z2Hk-xNjcxwHof3gpA/edit?usp=sharing)
 [![Email](https://img.shields.io/badge/Email-leo.yakubov%40gmail.com-EA4335?logo=gmail)](mailto:leo.yakubov@gmail.com)
 
-Senior Java Backend Engineer with 10+ years of experience building and modernizing
+Java Backend Engineer with 10+ years of experience building and modernizing
 enterprise applications and SaaS products.
 
 I enjoy building backend systems that are easy to understand, evolve, automate,
@@ -17,24 +17,24 @@ troubleshooting, CI/CD, deployment automation, and operational ownership.
 
 ## 🛠 Tech Stack
 
-### Backend
+#### Backend
 
 Java • Spring Framework • Spring Boot • Spring Security • Hibernate / JPA •
 REST APIs • OpenAPI
 
-### Data
+#### Data
 
 MySQL • PostgreSQL • MongoDB • Redis • Solr
 
-### Messaging
+#### Messaging
 
 ActiveMQ
 
-### Infrastructure
+#### Infrastructure
 
 Docker • AWS (EC2, S3, Cognito) • Linux • Flyway • Liquibase
 
-### Testing & CI/CD
+#### Testing & CI/CD
 
 JUnit • Mockito • Testcontainers • GitHub Actions • Jenkins • GitLab CI
 
@@ -80,22 +80,6 @@ Reference implementation of secure authentication workflows.
 - Production-ready authentication flows
 
 ---
-
-## 💡 Engineering Interests
-
-- Production-ready backend systems
-- Backend modernization
-- Modular monolith architecture
-- Test automation and CI/CD
-- Production troubleshooting
-- Distributed systems fundamentals
-- Cloud technologies
-- AI-assisted software development
-
----
-
-⭐ I enjoy building software that remains maintainable, observable, and reliable
-long after its first release.
 
 [weblink-pilot]: https://github.com/leoyakubov/weblink-pilot
 [two-factor-auth]: https://github.com/leoyakubov/2-factor-authentication-demo
