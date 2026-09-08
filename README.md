@@ -4,14 +4,11 @@
 [![Resume](https://img.shields.io/badge/Resume-PDF-red)](https://docs.google.com/document/d/1I6aXygtT8o2w48wzY8k5rRfC2z2Hk-xNjcxwHof3gpA/edit?usp=sharing)
 [![Email](https://img.shields.io/badge/Email-leo.yakubov%40gmail.com-EA4335?logo=gmail)](mailto:leo.yakubov@gmail.com)
 
-Java Backend Engineer with 10+ years of experience building and modernizing
-enterprise applications and SaaS products.
+Java Backend Engineer with 10+ years of experience working on enterprise applications and SaaS products.
 
-I enjoy building backend systems that are easy to understand, evolve, automate,
-and operate reliably in production.
+Most of my background is in Java and Spring, with a lot of hands-on work around backend modernization, complex business logic, production troubleshooting, CI/CD, and long-lived systems.
 
-My background includes enterprise platforms, backend modernization, production
-troubleshooting, CI/CD, deployment automation, and operational ownership.
+I also enjoy automating repetitive tasks and building small tools to make everyday things easier.
 
 ---
 
